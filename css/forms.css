@@ -1,0 +1,164 @@
+/* ===== FORMULARIOS ===== */
+.form-group {
+    margin-bottom: var(--spacing-lg);
+}
+
+.form-label {
+    display: block;
+    margin-bottom: var(--spacing-sm);
+    font-weight: bold;
+    color: var(--text-dark);
+}
+
+.form-control {
+    width: 100%;
+    padding: var(--spacing-md);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+.form-text {
+    margin-top: var(--spacing-xs);
+    font-size: 12px;
+    color: var(--text-medium);
+}
+
+/* ===== SECCIÓN DE CONTRASEÑA MEJORADA ===== */
+.password-section {
+    border: 2px solid var(--border-color);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-lg);
+    margin: var(--spacing-xl) 0;
+    background: var(--bg-light);
+    transition: all 0.3s ease;
+}
+
+.password-section:focus-within {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 10px rgba(0,123,255,0.1);
+}
+
+.password-toggle {
+    display: flex;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+    cursor: pointer;
+    padding: var(--spacing-sm);
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.password-toggle:hover {
+    background: rgba(0,123,255,0.05);
+}
+
+.password-toggle input[type="checkbox"] {
+    margin-right: var(--spacing-sm);
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.password-toggle label {
+    cursor: pointer;
+    font-weight: bold;
+    color: var(--text-dark);
+    margin: 0;
+}
+
+.password-fields {
+    margin-top: var(--spacing-md);
+    padding-top: var(--spacing-md);
+    border-top: 1px solid var(--border-color);
+    display: none;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: all 0.3s ease-in-out;
+}
+
+.password-fields.show-password-fields {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== VALIDACIONES ===== */
+.validation-message {
+    margin-top: var(--spacing-xs);
+    font-size: 12px;
+}
+
+.validation-valid {
+    color: var(--success-color);
+}
+
+.validation-invalid {
+    color: var(--danger-color);
+}
+
+/* ===== GRID DE FORMULARIOS ===== */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+/* ===== ACCIONES DE FORMULARIO ===== */
+.form-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-xl);
+}
+
+.form-actions .btn {
+    flex: 1;
+}
+
+/* ===== CHECKBOX Y RADIO ===== */
+.form-check {
+    display: flex;
+    align-items: center;
+    margin-bottom: var(--spacing-sm);
+}
+
+.form-check-input {
+    margin-right: var(--spacing-sm);
+}
+
+.form-check-label {
+    margin: 0;
+    cursor: pointer;
+}
+
+/* ===== GRUPOS DE BOTONES ===== */
+.btn-group {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.btn-group .btn {
+    flex: 1;
+}
+
+/* ===== ANIMACIONES ===== */
+@keyframes fadeIn {
+    from { 
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to { 
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.3s ease-in-out;
+}
